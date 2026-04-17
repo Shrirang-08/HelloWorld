@@ -1,0 +1,14 @@
+D:\CapGeminiTraining\HelloWorld\helloworld\bin\Debug\net8.0\helloworld.exe
+D:\CapGeminiTraining\HelloWorld\helloworld\bin\Debug\net8.0\helloworld.deps.json
+D:\CapGeminiTraining\HelloWorld\helloworld\bin\Debug\net8.0\helloworld.runtimeconfig.json
+D:\CapGeminiTraining\HelloWorld\helloworld\bin\Debug\net8.0\helloworld.dll
+D:\CapGeminiTraining\HelloWorld\helloworld\bin\Debug\net8.0\helloworld.pdb
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.GeneratedMSBuildEditorConfig.editorconfig
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.AssemblyInfoInputs.cache
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.AssemblyInfo.cs
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.csproj.CoreCompileInputs.cache
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.dll
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\refint\helloworld.dll
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.pdb
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\helloworld.genruntimeconfig.cache
+D:\CapGeminiTraining\HelloWorld\helloworld\obj\Debug\net8.0\ref\helloworld.dll
